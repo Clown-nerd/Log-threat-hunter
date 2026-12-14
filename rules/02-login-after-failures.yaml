@@ -1,0 +1,7 @@
+name: Successful SSH login after failures
+type: login_after_failures
+severity: critical
+technique_id: T1078
+parameters:
+  threshold: 5
+  window_minutes: 10

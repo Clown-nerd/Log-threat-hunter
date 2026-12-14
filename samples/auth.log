@@ -1,0 +1,11 @@
+Dec 14 10:00:01 host sshd[101]: Failed password for alice from 192.0.2.10 port 2201 ssh2
+Dec 14 10:00:20 host sshd[102]: Failed password for alice from 192.0.2.10 port 2202 ssh2
+Dec 14 10:00:39 host sshd[103]: Failed password for alice from 192.0.2.10 port 2203 ssh2
+Dec 14 10:00:58 host sshd[104]: Failed password for alice from 192.0.2.10 port 2204 ssh2
+Dec 14 10:01:17 host sshd[105]: Failed password for alice from 192.0.2.10 port 2205 ssh2
+Dec 14 10:01:24 host sshd[106]: Accepted password for alice from 192.0.2.10 port 2206 ssh2
+Dec 14 10:02:01 host sshd[107]: Invalid user guest from 198.51.100.20 port 2207
+Dec 14 10:02:11 host sshd[108]: Invalid user admin from 198.51.100.20 port 2208
+Dec 14 10:02:21 host sshd[109]: Invalid user deploy from 198.51.100.20 port 2209
+Dec 14 10:02:31 host sshd[110]: Invalid user oracle from 198.51.100.20 port 2210
+Dec 14 10:02:41 host sshd[111]: Invalid user test from 198.51.100.20 port 2211

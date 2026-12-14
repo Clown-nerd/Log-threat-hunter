@@ -1,0 +1,7 @@
+name: SSH brute force
+type: ssh_brute_force
+severity: high
+technique_id: T1110
+parameters:
+  threshold: 5
+  window_minutes: 5

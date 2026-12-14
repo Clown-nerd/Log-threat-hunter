@@ -1,0 +1,7 @@
+name: High-rate HTTP 404 scanning
+type: http_404_rate
+severity: medium
+technique_id: T1595
+parameters:
+  threshold: 10
+  window_minutes: 1

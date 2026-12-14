@@ -1,0 +1,6 @@
+name: SQL injection probe
+type: url_pattern
+severity: high
+technique_id: T1190
+parameters:
+  pattern: 'union(?:%20|[ +])select|select.{0,30}from|%27(?:%20|[ +])?(?:or|and)(?:%20|[ +])+\d'

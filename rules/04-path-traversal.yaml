@@ -1,0 +1,6 @@
+name: Path traversal probe
+type: url_pattern
+severity: high
+technique_id: T1190
+parameters:
+  pattern: "(?:\\.\\./|%2e%2e(?:%2f|/|%5c)|\\.\\.%5c)"
